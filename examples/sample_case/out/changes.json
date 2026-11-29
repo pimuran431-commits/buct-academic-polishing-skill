@@ -1,0 +1,74 @@
+[
+  {
+    "sid": "P001-01-S01",
+    "pid": "P001-01",
+    "original": "studied",
+    "revised": "studies",
+    "change_type": "grammar",
+    "risk": "low",
+    "reason": "语法、句法或措辞调整，保持原意"
+  },
+  {
+    "sid": "P001-01-S01",
+    "pid": "P001-01",
+    "original": "show",
+    "revised": "shown",
+    "change_type": "grammar",
+    "risk": "low",
+    "reason": "语法、句法或措辞调整，保持原意"
+  },
+  {
+    "sid": "P001-01-S01",
+    "pid": "P001-01",
+    "original": "reduce",
+    "revised": "reduces",
+    "change_type": "grammar",
+    "risk": "low",
+    "reason": "语法、句法或措辞调整，保持原意"
+  },
+  {
+    "sid": "P001-01-S01",
+    "pid": "P001-01",
+    "original": "patient",
+    "revised": "patients",
+    "change_type": "grammar",
+    "risk": "low",
+    "reason": "语法、句法或措辞调整，保持原意"
+  },
+  {
+    "sid": "P001-01-S02",
+    "pid": "P001-01",
+    "original": "patient",
+    "revised": "patients",
+    "change_type": "grammar",
+    "risk": "low",
+    "reason": "语法、句法或措辞调整，保持原意"
+  },
+  {
+    "sid": "P001-01-S02",
+    "pid": "P001-01",
+    "original": "week",
+    "revised": "weeks",
+    "change_type": "grammar",
+    "risk": "low",
+    "reason": "语法、句法或措辞调整，保持原意"
+  },
+  {
+    "sid": "P001-01-S03",
+    "pid": "P001-01",
+    "original": "result",
+    "revised": "results",
+    "change_type": "terminology",
+    "risk": "medium",
+    "reason": "术语形式变化；需与锁定术语一致"
+  },
+  {
+    "sid": "P001-01-S04",
+    "pid": "P001-01",
+    "original": "suggests",
+    "revised": "suggest",
+    "change_type": "grammar",
+    "risk": "low",
+    "reason": "语法、句法或措辞调整，保持原意"
+  }
+]

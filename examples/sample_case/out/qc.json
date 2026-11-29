@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "paragraphs": 1,
+  "sentences": 4,
+  "changes": 8,
+  "hard_failures": [],
+  "soft_issues": [],
+  "missing_revisions": [],
+  "human_review": [
+    {
+      "pid": "P001-01",
+      "note": "语法与单复数修正，未改变数字、引用或结论强度"
+    }
+  ],
+  "counts": {
+    "hard_failures": 0,
+    "soft_issues": 0,
+    "sentences": 4,
+    "changes": 8
+  }
+}

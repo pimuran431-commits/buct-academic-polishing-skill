@@ -1,0 +1,56 @@
+{
+  "input": "/tmp/pa02-v2-work/paragraphs.jsonl",
+  "baseline_available": true,
+  "baseline": {
+    "paragraphs": 1,
+    "completed": 1,
+    "coverage": 1.0,
+    "numbers_preserved": 0.0,
+    "units_preserved": 1.0,
+    "citations_preserved": 0.0,
+    "hedge_preserved": 0.0,
+    "terms_consistent": 1.0,
+    "weighted_preservation_score": 35.0,
+    "rows": [
+      {
+        "numbers": false,
+        "units": true,
+        "citations": false,
+        "hedge": false,
+        "terms": true,
+        "hedge_verdict": "strengthened",
+        "pid": "P001-01"
+      }
+    ]
+  },
+  "skill": {
+    "paragraphs": 1,
+    "completed": 1,
+    "coverage": 1.0,
+    "numbers_preserved": 1.0,
+    "units_preserved": 1.0,
+    "citations_preserved": 1.0,
+    "hedge_preserved": 1.0,
+    "terms_consistent": 1.0,
+    "weighted_preservation_score": 100.0,
+    "rows": [
+      {
+        "numbers": true,
+        "units": true,
+        "citations": true,
+        "hedge": true,
+        "terms": true,
+        "hedge_verdict": "preserved",
+        "pid": "P001-01"
+      }
+    ]
+  },
+  "delta": {
+    "numbers": 1.0,
+    "units": 0.0,
+    "citations": 1.0,
+    "hedge": 1.0,
+    "terms": 0.0,
+    "weighted": 65.0
+  }
+}

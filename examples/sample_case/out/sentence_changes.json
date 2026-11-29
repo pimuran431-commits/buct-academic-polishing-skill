@@ -1,0 +1,202 @@
+[
+  {
+    "sid": "P001-01-S01",
+    "pid": "P001-01",
+    "page": 1,
+    "section": "",
+    "original": "Recent studied have show that compound X reduce LDL-C in patient with hyperlipidemia.",
+    "revised": "Recent studies have shown that compound X reduces LDL-C in patients with hyperlipidemia.",
+    "change_type": "grammar",
+    "risk": "low",
+    "reason": "语法、句法或措辞调整，保持原意",
+    "edits": [
+      {
+        "sid": "P001-01-S01",
+        "pid": "P001-01",
+        "original": "studied",
+        "revised": "studies",
+        "change_type": "grammar",
+        "risk": "low",
+        "reason": "语法、句法或措辞调整，保持原意"
+      },
+      {
+        "sid": "P001-01-S01",
+        "pid": "P001-01",
+        "original": "show",
+        "revised": "shown",
+        "change_type": "grammar",
+        "risk": "low",
+        "reason": "语法、句法或措辞调整，保持原意"
+      },
+      {
+        "sid": "P001-01-S01",
+        "pid": "P001-01",
+        "original": "reduce",
+        "revised": "reduces",
+        "change_type": "grammar",
+        "risk": "low",
+        "reason": "语法、句法或措辞调整，保持原意"
+      },
+      {
+        "sid": "P001-01-S01",
+        "pid": "P001-01",
+        "original": "patient",
+        "revised": "patients",
+        "change_type": "grammar",
+        "risk": "low",
+        "reason": "语法、句法或措辞调整，保持原意"
+      }
+    ],
+    "hedge": {
+      "verdict": "preserved",
+      "source": {
+        "strong": 1,
+        "moderate": 0,
+        "weak": 0
+      },
+      "revised": {
+        "strong": 1,
+        "moderate": 0,
+        "weak": 0
+      },
+      "source_terms": [
+        "strong:show"
+      ],
+      "revised_terms": [
+        "strong:shown"
+      ]
+    },
+    "evidence": "page 1, paragraph P001-01, sentence 1"
+  },
+  {
+    "sid": "P001-01-S02",
+    "pid": "P001-01",
+    "page": 1,
+    "section": "",
+    "original": "In this study, we enrolled 120 patient and treated them with 10 mg/day of compound X for 8 week.",
+    "revised": "In this study, we enrolled 120 patients and treated them with 10 mg/day of compound X for 8 weeks.",
+    "change_type": "grammar",
+    "risk": "low",
+    "reason": "语法、句法或措辞调整，保持原意",
+    "edits": [
+      {
+        "sid": "P001-01-S02",
+        "pid": "P001-01",
+        "original": "patient",
+        "revised": "patients",
+        "change_type": "grammar",
+        "risk": "low",
+        "reason": "语法、句法或措辞调整，保持原意"
+      },
+      {
+        "sid": "P001-01-S02",
+        "pid": "P001-01",
+        "original": "week",
+        "revised": "weeks",
+        "change_type": "grammar",
+        "risk": "low",
+        "reason": "语法、句法或措辞调整，保持原意"
+      }
+    ],
+    "hedge": {
+      "verdict": "preserved",
+      "source": {
+        "strong": 0,
+        "moderate": 0,
+        "weak": 0
+      },
+      "revised": {
+        "strong": 0,
+        "moderate": 0,
+        "weak": 0
+      },
+      "source_terms": [],
+      "revised_terms": []
+    },
+    "evidence": "page 1, paragraph P001-01, sentence 2"
+  },
+  {
+    "sid": "P001-01-S03",
+    "pid": "P001-01",
+    "page": 1,
+    "section": "",
+    "original": "The result showed a 15.2% reduction (p<0.05) [3].",
+    "revised": "The results showed a 15.2% reduction (p<0.05) [3].",
+    "change_type": "terminology",
+    "risk": "medium",
+    "reason": "术语形式变化；需与锁定术语一致",
+    "edits": [
+      {
+        "sid": "P001-01-S03",
+        "pid": "P001-01",
+        "original": "result",
+        "revised": "results",
+        "change_type": "terminology",
+        "risk": "medium",
+        "reason": "术语形式变化；需与锁定术语一致"
+      }
+    ],
+    "hedge": {
+      "verdict": "preserved",
+      "source": {
+        "strong": 1,
+        "moderate": 0,
+        "weak": 0
+      },
+      "revised": {
+        "strong": 1,
+        "moderate": 0,
+        "weak": 0
+      },
+      "source_terms": [
+        "strong:showed"
+      ],
+      "revised_terms": [
+        "strong:showed"
+      ]
+    },
+    "evidence": "page 1, paragraph P001-01, sentence 3"
+  },
+  {
+    "sid": "P001-01-S04",
+    "pid": "P001-01",
+    "page": 1,
+    "section": "",
+    "original": "These findings suggests that compound X is effective and safe.",
+    "revised": "These findings suggest that compound X is effective and safe.",
+    "change_type": "grammar",
+    "risk": "low",
+    "reason": "语法、句法或措辞调整，保持原意",
+    "edits": [
+      {
+        "sid": "P001-01-S04",
+        "pid": "P001-01",
+        "original": "suggests",
+        "revised": "suggest",
+        "change_type": "grammar",
+        "risk": "low",
+        "reason": "语法、句法或措辞调整，保持原意"
+      }
+    ],
+    "hedge": {
+      "verdict": "preserved",
+      "source": {
+        "strong": 0,
+        "moderate": 1,
+        "weak": 0
+      },
+      "revised": {
+        "strong": 0,
+        "moderate": 1,
+        "weak": 0
+      },
+      "source_terms": [
+        "moderate:suggests"
+      ],
+      "revised_terms": [
+        "moderate:suggest"
+      ]
+    },
+    "evidence": "page 1, paragraph P001-01, sentence 4"
+  }
+]

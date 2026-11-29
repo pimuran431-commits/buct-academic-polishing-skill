@@ -1,0 +1,193 @@
+{
+  "locked_terms": 25,
+  "term_variants": [
+    {
+      "term_en": "abstract",
+      "preferred": "Abstract",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "introduction",
+      "preferred": "Introduction",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "related work",
+      "preferred": "Related Work",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "methods",
+      "preferred": "Methods",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "materials and methods",
+      "preferred": "Materials and Methods",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "results",
+      "preferred": "Results",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "discussion",
+      "preferred": "Discussion",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "conclusion",
+      "preferred": "Conclusion",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "references",
+      "preferred": "References",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "supplementary material",
+      "preferred": "Supplementary Material",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "figure",
+      "preferred": "Figure",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "table",
+      "preferred": "Table",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "equation",
+      "preferred": "Equation",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "significant",
+      "preferred": "significant",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "not significant",
+      "preferred": "not significant",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "in vitro",
+      "preferred": "in vitro",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "in vivo",
+      "preferred": "in vivo",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "randomized controlled trial",
+      "preferred": "randomized controlled trial",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "placebo",
+      "preferred": "placebo",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "adverse event",
+      "preferred": "adverse event",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "primary endpoint",
+      "preferred": "primary endpoint",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "confidence interval",
+      "preferred": "confidence interval",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "standard deviation",
+      "preferred": "standard deviation",
+      "occurrences": 0,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "compound X",
+      "preferred": "compound X",
+      "occurrences": 3,
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "term_en": "LDL-C",
+      "preferred": "LDL-C",
+      "occurrences": 1,
+      "variant_count": 0,
+      "variants": []
+    }
+  ],
+  "term_variant_total": 0,
+  "glossary_conflicts": [],
+  "abbreviations": [
+    {
+      "abbr": "LDL",
+      "pid": "P001-01",
+      "defined_at_first_use": true,
+      "context": "Recent studied have show that compound X reduce LDL-C in patient with hyperlipidemia. In this study, we enrolled 120 patient and tr"
+    }
+  ],
+  "undefined_abbreviations": [],
+  "mixed_language_pids": [],
+  "ok": true
+}

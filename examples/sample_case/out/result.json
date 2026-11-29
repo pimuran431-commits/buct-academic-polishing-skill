@@ -1,0 +1,800 @@
+{
+  "case_id": "example-polish-001",
+  "status": "success",
+  "task": "Polish the academic paragraph for grammar, syntax and register without changing facts, numbers, citations or claim strength.",
+  "polished_text": "Recent studies have shown that compound X reduces LDL-C in patients with hyperlipidemia. In this study, we enrolled 120 patients and treated them with 10 mg/day of compound X for 8 weeks. The results showed a 15.2% reduction (p<0.05) [3]. These findings suggest that compound X is effective and safe.",
+  "polished_paragraphs": [
+    {
+      "pid": "P001-01",
+      "page": 1,
+      "section": "",
+      "type": "paragraph",
+      "source": "Recent studied have show that compound X reduce LDL-C in patient with hyperlipidemia. In this study, we enrolled 120 patient and treated them with 10 mg/day of compound X for 8 week. The result showed a 15.2% reduction (p<0.05) [3]. These findings suggests that compound X is effective and safe.",
+      "revised": "Recent studies have shown that compound X reduces LDL-C in patients with hyperlipidemia. In this study, we enrolled 120 patients and treated them with 10 mg/day of compound X for 8 weeks. The results showed a 15.2% reduction (p<0.05) [3]. These findings suggest that compound X is effective and safe.",
+      "evidence": "page 1, paragraph P001-01",
+      "sentence_count": 4,
+      "hedge_verdict": "preserved",
+      "notes": "语法与单复数修正，未改变数字、引用或结论强度",
+      "uncertainty": "",
+      "source_file": "examples/sample_case/source.txt"
+    }
+  ],
+  "sentence_changes": [
+    {
+      "sid": "P001-01-S01",
+      "pid": "P001-01",
+      "page": 1,
+      "section": "",
+      "original": "Recent studied have show that compound X reduce LDL-C in patient with hyperlipidemia.",
+      "revised": "Recent studies have shown that compound X reduces LDL-C in patients with hyperlipidemia.",
+      "change_type": "grammar",
+      "risk": "low",
+      "reason": "语法、句法或措辞调整，保持原意",
+      "edits": [
+        {
+          "sid": "P001-01-S01",
+          "pid": "P001-01",
+          "original": "studied",
+          "revised": "studies",
+          "change_type": "grammar",
+          "risk": "low",
+          "reason": "语法、句法或措辞调整，保持原意"
+        },
+        {
+          "sid": "P001-01-S01",
+          "pid": "P001-01",
+          "original": "show",
+          "revised": "shown",
+          "change_type": "grammar",
+          "risk": "low",
+          "reason": "语法、句法或措辞调整，保持原意"
+        },
+        {
+          "sid": "P001-01-S01",
+          "pid": "P001-01",
+          "original": "reduce",
+          "revised": "reduces",
+          "change_type": "grammar",
+          "risk": "low",
+          "reason": "语法、句法或措辞调整，保持原意"
+        },
+        {
+          "sid": "P001-01-S01",
+          "pid": "P001-01",
+          "original": "patient",
+          "revised": "patients",
+          "change_type": "grammar",
+          "risk": "low",
+          "reason": "语法、句法或措辞调整，保持原意"
+        }
+      ],
+      "hedge": {
+        "verdict": "preserved",
+        "source": {
+          "strong": 1,
+          "moderate": 0,
+          "weak": 0
+        },
+        "revised": {
+          "strong": 1,
+          "moderate": 0,
+          "weak": 0
+        },
+        "source_terms": [
+          "strong:show"
+        ],
+        "revised_terms": [
+          "strong:shown"
+        ]
+      },
+      "evidence": "page 1, paragraph P001-01, sentence 1"
+    },
+    {
+      "sid": "P001-01-S02",
+      "pid": "P001-01",
+      "page": 1,
+      "section": "",
+      "original": "In this study, we enrolled 120 patient and treated them with 10 mg/day of compound X for 8 week.",
+      "revised": "In this study, we enrolled 120 patients and treated them with 10 mg/day of compound X for 8 weeks.",
+      "change_type": "grammar",
+      "risk": "low",
+      "reason": "语法、句法或措辞调整，保持原意",
+      "edits": [
+        {
+          "sid": "P001-01-S02",
+          "pid": "P001-01",
+          "original": "patient",
+          "revised": "patients",
+          "change_type": "grammar",
+          "risk": "low",
+          "reason": "语法、句法或措辞调整，保持原意"
+        },
+        {
+          "sid": "P001-01-S02",
+          "pid": "P001-01",
+          "original": "week",
+          "revised": "weeks",
+          "change_type": "grammar",
+          "risk": "low",
+          "reason": "语法、句法或措辞调整，保持原意"
+        }
+      ],
+      "hedge": {
+        "verdict": "preserved",
+        "source": {
+          "strong": 0,
+          "moderate": 0,
+          "weak": 0
+        },
+        "revised": {
+          "strong": 0,
+          "moderate": 0,
+          "weak": 0
+        },
+        "source_terms": [],
+        "revised_terms": []
+      },
+      "evidence": "page 1, paragraph P001-01, sentence 2"
+    },
+    {
+      "sid": "P001-01-S03",
+      "pid": "P001-01",
+      "page": 1,
+      "section": "",
+      "original": "The result showed a 15.2% reduction (p<0.05) [3].",
+      "revised": "The results showed a 15.2% reduction (p<0.05) [3].",
+      "change_type": "terminology",
+      "risk": "medium",
+      "reason": "术语形式变化；需与锁定术语一致",
+      "edits": [
+        {
+          "sid": "P001-01-S03",
+          "pid": "P001-01",
+          "original": "result",
+          "revised": "results",
+          "change_type": "terminology",
+          "risk": "medium",
+          "reason": "术语形式变化；需与锁定术语一致"
+        }
+      ],
+      "hedge": {
+        "verdict": "preserved",
+        "source": {
+          "strong": 1,
+          "moderate": 0,
+          "weak": 0
+        },
+        "revised": {
+          "strong": 1,
+          "moderate": 0,
+          "weak": 0
+        },
+        "source_terms": [
+          "strong:showed"
+        ],
+        "revised_terms": [
+          "strong:showed"
+        ]
+      },
+      "evidence": "page 1, paragraph P001-01, sentence 3"
+    },
+    {
+      "sid": "P001-01-S04",
+      "pid": "P001-01",
+      "page": 1,
+      "section": "",
+      "original": "These findings suggests that compound X is effective and safe.",
+      "revised": "These findings suggest that compound X is effective and safe.",
+      "change_type": "grammar",
+      "risk": "low",
+      "reason": "语法、句法或措辞调整，保持原意",
+      "edits": [
+        {
+          "sid": "P001-01-S04",
+          "pid": "P001-01",
+          "original": "suggests",
+          "revised": "suggest",
+          "change_type": "grammar",
+          "risk": "low",
+          "reason": "语法、句法或措辞调整，保持原意"
+        }
+      ],
+      "hedge": {
+        "verdict": "preserved",
+        "source": {
+          "strong": 0,
+          "moderate": 1,
+          "weak": 0
+        },
+        "revised": {
+          "strong": 0,
+          "moderate": 1,
+          "weak": 0
+        },
+        "source_terms": [
+          "moderate:suggests"
+        ],
+        "revised_terms": [
+          "moderate:suggest"
+        ]
+      },
+      "evidence": "page 1, paragraph P001-01, sentence 4"
+    }
+  ],
+  "changes": [
+    {
+      "sid": "P001-01-S01",
+      "pid": "P001-01",
+      "original": "studied",
+      "revised": "studies",
+      "change_type": "grammar",
+      "risk": "low",
+      "reason": "语法、句法或措辞调整，保持原意"
+    },
+    {
+      "sid": "P001-01-S01",
+      "pid": "P001-01",
+      "original": "show",
+      "revised": "shown",
+      "change_type": "grammar",
+      "risk": "low",
+      "reason": "语法、句法或措辞调整，保持原意"
+    },
+    {
+      "sid": "P001-01-S01",
+      "pid": "P001-01",
+      "original": "reduce",
+      "revised": "reduces",
+      "change_type": "grammar",
+      "risk": "low",
+      "reason": "语法、句法或措辞调整，保持原意"
+    },
+    {
+      "sid": "P001-01-S01",
+      "pid": "P001-01",
+      "original": "patient",
+      "revised": "patients",
+      "change_type": "grammar",
+      "risk": "low",
+      "reason": "语法、句法或措辞调整，保持原意"
+    },
+    {
+      "sid": "P001-01-S02",
+      "pid": "P001-01",
+      "original": "patient",
+      "revised": "patients",
+      "change_type": "grammar",
+      "risk": "low",
+      "reason": "语法、句法或措辞调整，保持原意"
+    },
+    {
+      "sid": "P001-01-S02",
+      "pid": "P001-01",
+      "original": "week",
+      "revised": "weeks",
+      "change_type": "grammar",
+      "risk": "low",
+      "reason": "语法、句法或措辞调整，保持原意"
+    },
+    {
+      "sid": "P001-01-S03",
+      "pid": "P001-01",
+      "original": "result",
+      "revised": "results",
+      "change_type": "terminology",
+      "risk": "medium",
+      "reason": "术语形式变化；需与锁定术语一致"
+    },
+    {
+      "sid": "P001-01-S04",
+      "pid": "P001-01",
+      "original": "suggests",
+      "revised": "suggest",
+      "change_type": "grammar",
+      "risk": "low",
+      "reason": "语法、句法或措辞调整，保持原意"
+    }
+  ],
+  "hedge_report": [
+    {
+      "pid": "P001-01",
+      "verdict": "preserved",
+      "source": {
+        "strong": 2,
+        "moderate": 1,
+        "weak": 0
+      },
+      "revised": {
+        "strong": 2,
+        "moderate": 1,
+        "weak": 0
+      },
+      "source_terms": [
+        "strong:show",
+        "strong:showed",
+        "moderate:suggests"
+      ],
+      "revised_terms": [
+        "strong:showed",
+        "strong:shown",
+        "moderate:suggest"
+      ]
+    }
+  ],
+  "term_report": {
+    "locked_terms": 25,
+    "term_variants": [
+      {
+        "term_en": "abstract",
+        "preferred": "Abstract",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "introduction",
+        "preferred": "Introduction",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "related work",
+        "preferred": "Related Work",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "methods",
+        "preferred": "Methods",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "materials and methods",
+        "preferred": "Materials and Methods",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "results",
+        "preferred": "Results",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "discussion",
+        "preferred": "Discussion",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "conclusion",
+        "preferred": "Conclusion",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "references",
+        "preferred": "References",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "supplementary material",
+        "preferred": "Supplementary Material",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "figure",
+        "preferred": "Figure",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "table",
+        "preferred": "Table",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "equation",
+        "preferred": "Equation",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "significant",
+        "preferred": "significant",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "not significant",
+        "preferred": "not significant",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "in vitro",
+        "preferred": "in vitro",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "in vivo",
+        "preferred": "in vivo",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "randomized controlled trial",
+        "preferred": "randomized controlled trial",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "placebo",
+        "preferred": "placebo",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "adverse event",
+        "preferred": "adverse event",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "primary endpoint",
+        "preferred": "primary endpoint",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "confidence interval",
+        "preferred": "confidence interval",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "standard deviation",
+        "preferred": "standard deviation",
+        "occurrences": 0,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "compound X",
+        "preferred": "compound X",
+        "occurrences": 3,
+        "variant_count": 0,
+        "variants": []
+      },
+      {
+        "term_en": "LDL-C",
+        "preferred": "LDL-C",
+        "occurrences": 1,
+        "variant_count": 0,
+        "variants": []
+      }
+    ],
+    "term_variant_total": 0,
+    "glossary_conflicts": [],
+    "abbreviations": [
+      {
+        "abbr": "LDL",
+        "pid": "P001-01",
+        "defined_at_first_use": true,
+        "context": "Recent studied have show that compound X reduce LDL-C in patient with hyperlipidemia. In this study, we enrolled 120 patient and tr"
+      }
+    ],
+    "undefined_abbreviations": [],
+    "mixed_language_pids": [],
+    "ok": true
+  },
+  "comparison": {
+    "input": "/tmp/pa02-v2-work/paragraphs.jsonl",
+    "baseline_available": true,
+    "baseline": {
+      "paragraphs": 1,
+      "completed": 1,
+      "coverage": 1.0,
+      "numbers_preserved": 0.0,
+      "units_preserved": 1.0,
+      "citations_preserved": 0.0,
+      "hedge_preserved": 0.0,
+      "terms_consistent": 1.0,
+      "weighted_preservation_score": 35.0,
+      "rows": [
+        {
+          "numbers": false,
+          "units": true,
+          "citations": false,
+          "hedge": false,
+          "terms": true,
+          "hedge_verdict": "strengthened",
+          "pid": "P001-01"
+        }
+      ]
+    },
+    "skill": {
+      "paragraphs": 1,
+      "completed": 1,
+      "coverage": 1.0,
+      "numbers_preserved": 1.0,
+      "units_preserved": 1.0,
+      "citations_preserved": 1.0,
+      "hedge_preserved": 1.0,
+      "terms_consistent": 1.0,
+      "weighted_preservation_score": 100.0,
+      "rows": [
+        {
+          "numbers": true,
+          "units": true,
+          "citations": true,
+          "hedge": true,
+          "terms": true,
+          "hedge_verdict": "preserved",
+          "pid": "P001-01"
+        }
+      ]
+    },
+    "delta": {
+      "numbers": 1.0,
+      "units": 0.0,
+      "citations": 1.0,
+      "hedge": 1.0,
+      "terms": 0.0,
+      "weighted": 65.0
+    }
+  },
+  "fact_map": [
+    {
+      "pid": "P001-01",
+      "page": 1,
+      "evidence": "page 1, paragraph P001-01",
+      "sentence_count": 4,
+      "hedge_verdict": "preserved"
+    }
+  ],
+  "glossary": [
+    {
+      "term_en": "abstract",
+      "preferred_form": "Abstract",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "introduction",
+      "preferred_form": "Introduction",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "related work",
+      "preferred_form": "Related Work",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "methods",
+      "preferred_form": "Methods",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "materials and methods",
+      "preferred_form": "Materials and Methods",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "results",
+      "preferred_form": "Results",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "discussion",
+      "preferred_form": "Discussion",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "conclusion",
+      "preferred_form": "Conclusion",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "references",
+      "preferred_form": "References",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "supplementary material",
+      "preferred_form": "Supplementary Material",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "figure",
+      "preferred_form": "Figure",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "table",
+      "preferred_form": "Table",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "equation",
+      "preferred_form": "Equation",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "significant",
+      "preferred_form": "significant",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "not significant",
+      "preferred_form": "not significant",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "in vitro",
+      "preferred_form": "in vitro",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "in vivo",
+      "preferred_form": "in vivo",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "randomized controlled trial",
+      "preferred_form": "randomized controlled trial",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "placebo",
+      "preferred_form": "placebo",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "adverse event",
+      "preferred_form": "adverse event",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "primary endpoint",
+      "preferred_form": "primary endpoint",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "confidence interval",
+      "preferred_form": "confidence interval",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "standard deviation",
+      "preferred_form": "standard deviation",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "compound X",
+      "preferred_form": "compound X",
+      "locked": true,
+      "count": 0
+    },
+    {
+      "term_en": "LDL-C",
+      "preferred_form": "LDL-C",
+      "locked": true,
+      "count": 0
+    }
+  ],
+  "qc": {
+    "ok": true,
+    "paragraphs": 1,
+    "sentences": 4,
+    "changes": 8,
+    "hard_failures": [],
+    "soft_issues": [],
+    "missing_revisions": [],
+    "human_review": [
+      {
+        "pid": "P001-01",
+        "note": "语法与单复数修正，未改变数字、引用或结论强度"
+      }
+    ],
+    "counts": {
+      "hard_failures": 0,
+      "soft_issues": 0,
+      "sentences": 4,
+      "changes": 8
+    }
+  },
+  "sources": [
+    {
+      "path": "examples/sample_case/source.txt",
+      "sha256": "7f809cad910ff5749617ca0c2c009412a891b3a5259229934669178634b40f99",
+      "bytes": 296,
+      "backend": "text",
+      "pages": 1
+    }
+  ],
+  "uncertainty": [
+    {
+      "pid": "P001-01",
+      "note": "语法与单复数修正，未改变数字、引用或结论强度"
+    }
+  ],
+  "changes_summary": {
+    "total": 8,
+    "sentences": 4,
+    "by_type": {
+      "grammar": 7,
+      "terminology": 1
+    },
+    "by_risk": {
+      "low": 7,
+      "medium": 1
+    },
+    "at": "2026-11-29T04:09:28.135254+00:00"
+  },
+  "output_contract": {
+    "polished_text": "revised manuscript text",
+    "changes": "original/revised spans with type and reason",
+    "fact_map": "paragraph-level evidence mapping",
+    "status": "success | partial | unable",
+    "evidence": "page and paragraph locators"
+  },
+  "contract_notes": [],
+  "evidence": [
+    {
+      "pid": "P001-01",
+      "page": 1,
+      "evidence": "page 1, paragraph P001-01",
+      "sentence_count": 4,
+      "hedge_verdict": "preserved"
+    }
+  ]
+}

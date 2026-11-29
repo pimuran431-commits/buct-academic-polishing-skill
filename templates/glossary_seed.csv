@@ -1,0 +1,26 @@
+term_en,term_zh,count,pids,pages,locked,notes
+abstract,Abstract,0,,,1,section heading
+introduction,Introduction,0,,,1,section heading
+related work,Related Work,0,,,1,section heading
+methods,Methods,0,,,1,section heading
+materials and methods,Materials and Methods,0,,,1,section heading
+results,Results,0,,,1,section heading
+discussion,Discussion,0,,,1,section heading
+conclusion,Conclusion,0,,,1,section heading
+references,References,0,,,1,section heading
+supplementary material,Supplementary Material,0,,,1,section heading
+figure,Figure,0,,,1,caption label
+table,Table,0,,,1,caption label
+equation,Equation,0,,,1,equation reference
+significant,significant,0,,,1,statistical wording
+not significant,not significant,0,,,1,statistical wording
+in vitro,in vitro,0,,,1,experiment type
+in vivo,in vivo,0,,,1,experiment type
+randomized controlled trial,randomized controlled trial,0,,,1,study design
+placebo,placebo,0,,,1,clinical term
+adverse event,adverse event,0,,,1,clinical term
+primary endpoint,primary endpoint,0,,,1,clinical term
+confidence interval,confidence interval,0,,,1,statistical term
+standard deviation,standard deviation,0,,,1,statistical term
+compound X,compound X,0,,,1,named compound
+LDL-C,LDL-C,0,,,1,abbreviation

@@ -1,0 +1,12 @@
+{
+  "case_id": "example-polish-001",
+  "task": "Polish the academic paragraph for grammar, syntax and register without changing facts, numbers, citations or claim strength.",
+  "input_files": ["source.txt"],
+  "output_contract": {
+    "polished_text": "revised manuscript text",
+    "changes": "original/revised spans with type and reason",
+    "fact_map": "paragraph-level evidence mapping",
+    "status": "success | partial | unable",
+    "evidence": "page and paragraph locators"
+  }
+}
