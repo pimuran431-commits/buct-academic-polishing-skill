@@ -1,0 +1,66 @@
+# Resource entry point for the document-structure-parser Skill.
+# Bundled paths are relative to this directory (the submission root's
+# environment/ folder); runtime paths describe the pinned evaluation image.
+
+schema_version: 1
+skill: document-structure-parser
+challenge: product-arena-08-3027d350
+
+runtime:
+  language: python
+  version: ">=3.9"
+  interpreter: /usr/bin/python3
+  network_required: false
+  packages: []                 # standard library only
+  optional_tools:
+    - name: PyMuPDF
+      note: preferred PDF text backend when preinstalled; not required
+    - name: pdfplumber
+      note: fallback PDF text backend
+    - name: pypdf
+      note: fallback PDF text backend
+    - name: pdftotext
+      note: command-line fallback, invoked with -layout
+    - name: deepseek-harness
+      note: evaluator-provided; the parser itself makes no model call
+
+paths:
+  skill_root: ..
+  input:
+    case: /input/case.json
+    task: /input/task.md
+    documents: /input
+    accepted_extensions: [".pdf", ".docx", ".md", ".markdown", ".txt", ".html", ".htm", ".xml"]
+  work: /app/work
+  output: /app/output
+  result: /app/output/result.json
+
+bundled_files:
+  - path: SKILL.md
+    kind: skill_definition
+  - path: README.md
+    kind: documentation
+  - path: examples/minimal_example.md
+    kind: synthetic_example
+  - path: scripts/parse_doc.py
+    kind: executable
+  - path: scripts/verify_contract.py
+    kind: validator
+
+commands:
+  parse: python3 scripts/parse_doc.py --case /input/case.json --out /app/output
+  verify: python3 scripts/verify_contract.py --case /input/case.json --result /app/output/result.json
+  self_test: python3 scripts/parse_doc.py --self-test
+
+limits:
+  max_text_files: 50
+  max_file_bytes: 512000
+  max_total_bytes: 2097152
+  model_requests: 64
+  wall_seconds: 900
+  response_tokens: 16384
+
+provenance:
+  algorithm: deterministic text/layout heuristics; no OCR and no learned model
+  coordinates: not available from text backends; page + block id is the locator
+  real_cases: supplied by the evaluation platform, not bundled here
