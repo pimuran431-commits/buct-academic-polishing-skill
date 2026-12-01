@@ -1,0 +1,42 @@
+# Resource entry point for the evaluator.
+# All paths are relative to this directory (the skill root).
+name: nanopub-assertions
+version: 0.1.0
+entrypoint: SKILL.md
+
+runtime:
+  python: ">=3.9"
+  network: false
+  packages: []
+  optional_pdf_backends:
+    - PyMuPDF (fitz)
+    - pdfplumber
+    - pypdf
+    - pdftotext (command line)
+
+resources:
+  - path: SKILL.md
+    role: skill
+  - path: README.md
+    role: documentation
+  - path: scripts/nanopub.py
+    role: script
+  - path: scripts/verify_contract.py
+    role: validator
+  - path: examples/minimal_example.md
+    role: example
+  - path: environment/resources.yaml
+    role: manifest
+
+contract:
+  input: /input/case.json
+  task: /input/task.md
+  work: /app/work
+  output: /app/output/result.json
+  side_outputs:
+    - /app/work/assertions.jsonl
+    - /app/work/nanopubs.trig
+  budget:
+    model_requests: 64
+    seconds: 900
+    tokens_per_response: 16384
