@@ -1,0 +1,62 @@
+# Resource entry point for the literature-knowledge-graph Skill.
+# All bundled paths are relative to this directory (the submission root's
+# environment/ folder); runtime paths describe the pinned evaluation image.
+
+schema_version: 1
+skill: literature-knowledge-graph
+challenge: product-arena-10-760d1a0b
+
+runtime:
+  language: python
+  version: ">=3.9"
+  interpreter: /usr/bin/python3
+  network_required: false
+  packages: []          # standard library only
+  optional_tools:
+    - name: deepseek-harness
+      note: evaluator-provided; the Skill itself needs no model call to build the graph
+
+paths:
+  skill_root: ..
+  input:
+    case: /input/case.json
+    task: /input/task.md
+    materials: /input
+    manifest_candidates:
+      - /input/corpus-manifest.json
+      - /input/primary-material.json
+      - /input/secondary-material.json
+      - /input/material.json
+  work: /app/work
+  output: /app/output
+  result: /app/output/result.json
+
+bundled_files:
+  - path: SKILL.md
+    kind: skill_definition
+  - path: README.md
+    kind: documentation
+  - path: examples/minimal_example.md
+    kind: synthetic_example
+  - path: scripts/kg_build.py
+    kind: executable
+  - path: scripts/verify_contract.py
+    kind: validator
+
+commands:
+  build: python3 scripts/kg_build.py --case /input/case.json --out /app/output
+  verify: python3 scripts/verify_contract.py --case /input/case.json --result /app/output/result.json
+  self_test: python3 scripts/kg_build.py --self-test
+
+limits:
+  max_text_files: 50
+  max_file_bytes: 512000
+  max_total_bytes: 2097152
+  model_requests: 64
+  wall_seconds: 900
+  response_tokens: 16384
+
+provenance:
+  algorithm: rule-based lexicon and cue extraction, no pretrained model, no external data
+  paragraph_ids: taken from the organizer input (JATS paragraph id when present)
+  real_cases: supplied by the evaluation platform, not bundled here
