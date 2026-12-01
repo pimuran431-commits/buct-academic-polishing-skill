@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "paragraphs": 5,
+  "hard_failures": [],
+  "soft_issues": [],
+  "glossary_missing": [],
+  "human_review": [
+    {
+      "pid": "P001-01",
+      "note": "标题翻译"
+    },
+    {
+      "pid": "P001-02",
+      "note": "结构标题"
+    },
+    {
+      "pid": "P001-04",
+      "note": "结构标题"
+    }
+  ],
+  "counts": {
+    "hard_failures": 0,
+    "glossary_missing": 0,
+    "soft_issues": 0
+  }
+}

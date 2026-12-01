@@ -1,0 +1,12 @@
+{
+  "case_id": "example-abstract-001",
+  "task": "Translate the paper into Chinese with paragraph-level bilingual alignment.",
+  "input_files": ["source.txt"],
+  "output_contract": {
+    "translation": "paragraph-level bilingual translation",
+    "glossary": "locked terminology table",
+    "status": "success | partial | unable",
+    "evidence": "page and paragraph locators",
+    "uncertainty": "items needing human review"
+  }
+}

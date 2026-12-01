@@ -1,0 +1,24 @@
+term_en,term_zh,count,pids,pages,locked,notes
+abstract,摘要,0,,,1,通用学术结构词
+introduction,引言,0,,,1,通用学术结构词
+related work,相关工作,0,,,1,通用学术结构词
+methods,方法,0,,,1,通用学术结构词
+materials and methods,材料与方法,0,,,1,通用学术结构词
+results,结果,0,,,1,通用学术结构词
+discussion,讨论,0,,,1,通用学术结构词
+conclusion,结论,0,,,1,通用学术结构词
+references,参考文献,0,,,1,通用学术结构词
+supplementary material,补充材料,0,,,1,通用学术结构词
+figure,图,0,,,1,图表题注
+table,表,0,,,1,图表题注
+equation,公式,0,,,1,公式引用
+significant,显著,0,,,1,统计表述
+not significant,不显著,0,,,1,统计表述
+in vitro,体外,0,,,1,实验类型
+in vivo,体内,0,,,1,实验类型
+randomized controlled trial,随机对照试验,0,,,1,临床研究
+placebo,安慰剂,0,,,1,临床研究
+adverse event,不良事件,0,,,1,临床研究
+primary endpoint,主要终点,0,,,1,临床研究
+confidence interval,置信区间,0,,,1,统计表述
+standard deviation,标准差,0,,,1,统计表述

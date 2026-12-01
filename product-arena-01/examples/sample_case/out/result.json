@@ -1,0 +1,376 @@
+{
+  "case_id": "example-abstract-001",
+  "status": "success",
+  "task": "Translate the paper into Chinese with paragraph-level bilingual alignment.",
+  "bilingual_paragraphs": [
+    {
+      "pid": "P001-01",
+      "page": 1,
+      "section": "A Randomized Study of Compound X in Adults",
+      "type": "heading",
+      "source": "A Randomized Study of Compound X in Adults",
+      "translation": "一项化合物 X 用于成人的随机研究",
+      "evidence": "page 1, paragraph P001-01",
+      "notes": "标题翻译",
+      "uncertainty": ""
+    },
+    {
+      "pid": "P001-02",
+      "page": 1,
+      "section": "Abstract",
+      "type": "heading",
+      "source": "Abstract",
+      "translation": "摘要",
+      "evidence": "page 1, paragraph P001-02",
+      "notes": "结构标题",
+      "uncertainty": ""
+    },
+    {
+      "pid": "P001-03",
+      "page": 1,
+      "section": "Abstract",
+      "type": "paragraph",
+      "source": "We conducted a 12-week randomized controlled trial of 240 participants receiving 5 mg/day of compound X. The primary endpoint, LDL-C reduction, reached 18.4% versus 6.1% in the placebo group (p < 0.001; 95% confidence interval 8.9-15.7%). Adverse events occurred in 9.2% of the treatment arm, and none were severe. We did not observe a significant change in body weight (Eq. (1)). Previous work [12] reported similar results (Smith et al., 2020).",
+      "translation": "我们开展了一项为期 12 周的随机对照试验，共 240 名参与者，每日接受 5 mg 化合物 X。主要终点 LDL-C 降低幅度达到 18.4%，安慰剂组为 6.1%（p < 0.001；95% 置信区间 8.9-15.7%）。治疗组不良事件发生率为 9.2%，且均为非严重事件。我们未观察到体重出现显著变化（式 (1)）。既往研究 [12] 报告了类似结果 (Smith et al., 2020)。",
+      "evidence": "page 1, paragraph P001-03",
+      "notes": "",
+      "uncertainty": ""
+    },
+    {
+      "pid": "P001-04",
+      "page": 1,
+      "section": "Methods",
+      "type": "heading",
+      "source": "Methods",
+      "translation": "方法",
+      "evidence": "page 1, paragraph P001-04",
+      "notes": "结构标题",
+      "uncertainty": ""
+    },
+    {
+      "pid": "P001-05",
+      "page": 1,
+      "section": "Methods",
+      "type": "paragraph",
+      "source": "Participants were excluded if they had renal impairment. Compound X was administered orally once daily. No serious adverse events were reported.",
+      "translation": "伴有肾功能损害者被排除。化合物 X 每日口服一次。未报告严重不良事件。",
+      "evidence": "page 1, paragraph P001-05",
+      "notes": "",
+      "uncertainty": ""
+    }
+  ],
+  "glossary": [
+    {
+      "term_en": "abstract",
+      "term_zh": "摘要",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "introduction",
+      "term_zh": "引言",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "related work",
+      "term_zh": "相关工作",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "methods",
+      "term_zh": "方法",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "materials and methods",
+      "term_zh": "材料与方法",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "results",
+      "term_zh": "结果",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "discussion",
+      "term_zh": "讨论",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "conclusion",
+      "term_zh": "结论",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "references",
+      "term_zh": "参考文献",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "supplementary material",
+      "term_zh": "补充材料",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "figure",
+      "term_zh": "图",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "table",
+      "term_zh": "表",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "equation",
+      "term_zh": "公式",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "significant",
+      "term_zh": "显著",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "not significant",
+      "term_zh": "不显著",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "in vitro",
+      "term_zh": "体外",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "in vivo",
+      "term_zh": "体内",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "randomized controlled trial",
+      "term_zh": "随机对照试验",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "placebo",
+      "term_zh": "安慰剂",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "adverse event",
+      "term_zh": "不良事件",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "primary endpoint",
+      "term_zh": "主要终点",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "confidence interval",
+      "term_zh": "置信区间",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    },
+    {
+      "term_en": "standard deviation",
+      "term_zh": "标准差",
+      "locked": true,
+      "count": 0,
+      "pages": []
+    }
+  ],
+  "qc": {
+    "ok": true,
+    "paragraphs": 5,
+    "hard_failures": [],
+    "soft_issues": [],
+    "glossary_missing": [],
+    "human_review": [
+      {
+        "pid": "P001-01",
+        "note": "标题翻译"
+      },
+      {
+        "pid": "P001-02",
+        "note": "结构标题"
+      },
+      {
+        "pid": "P001-04",
+        "note": "结构标题"
+      }
+    ],
+    "counts": {
+      "hard_failures": 0,
+      "glossary_missing": 0,
+      "soft_issues": 0
+    }
+  },
+  "sources": [
+    {
+      "path": "examples/sample_case/source.txt",
+      "sha256": "ceabff82e35d2f4f42306c6a31090db1c7d7790e3e8dfe4d253e99d90a8f31dd",
+      "bytes": 656,
+      "backend": "text",
+      "pages": 1
+    }
+  ],
+  "uncertainty": [
+    {
+      "pid": "P001-01",
+      "note": "标题翻译"
+    },
+    {
+      "pid": "P001-02",
+      "note": "结构标题"
+    },
+    {
+      "pid": "P001-04",
+      "note": "结构标题"
+    }
+  ],
+  "changes": [
+    {
+      "step": "extract",
+      "backend": [
+        "text"
+      ],
+      "paragraphs": 5
+    },
+    {
+      "step": "glossary",
+      "terms": 28,
+      "locked": 23
+    },
+    {
+      "step": "align",
+      "coverage": 1.0,
+      "missing": 0
+    },
+    {
+      "step": "check",
+      "ok": true,
+      "hard_failures": 0
+    },
+    {
+      "step": "assemble",
+      "at": "2026-11-28T08:13:24.296612+00:00"
+    }
+  ],
+  "output_contract": {
+    "translation": "paragraph-level bilingual translation",
+    "glossary": "locked terminology table",
+    "status": "success | partial | unable",
+    "evidence": "page and paragraph locators",
+    "uncertainty": "items needing human review"
+  },
+  "contract_notes": [],
+  "translation": [
+    {
+      "pid": "P001-01",
+      "page": 1,
+      "section": "A Randomized Study of Compound X in Adults",
+      "type": "heading",
+      "source": "A Randomized Study of Compound X in Adults",
+      "translation": "一项化合物 X 用于成人的随机研究",
+      "evidence": "page 1, paragraph P001-01",
+      "notes": "标题翻译",
+      "uncertainty": ""
+    },
+    {
+      "pid": "P001-02",
+      "page": 1,
+      "section": "Abstract",
+      "type": "heading",
+      "source": "Abstract",
+      "translation": "摘要",
+      "evidence": "page 1, paragraph P001-02",
+      "notes": "结构标题",
+      "uncertainty": ""
+    },
+    {
+      "pid": "P001-03",
+      "page": 1,
+      "section": "Abstract",
+      "type": "paragraph",
+      "source": "We conducted a 12-week randomized controlled trial of 240 participants receiving 5 mg/day of compound X. The primary endpoint, LDL-C reduction, reached 18.4% versus 6.1% in the placebo group (p < 0.001; 95% confidence interval 8.9-15.7%). Adverse events occurred in 9.2% of the treatment arm, and none were severe. We did not observe a significant change in body weight (Eq. (1)). Previous work [12] reported similar results (Smith et al., 2020).",
+      "translation": "我们开展了一项为期 12 周的随机对照试验，共 240 名参与者，每日接受 5 mg 化合物 X。主要终点 LDL-C 降低幅度达到 18.4%，安慰剂组为 6.1%（p < 0.001；95% 置信区间 8.9-15.7%）。治疗组不良事件发生率为 9.2%，且均为非严重事件。我们未观察到体重出现显著变化（式 (1)）。既往研究 [12] 报告了类似结果 (Smith et al., 2020)。",
+      "evidence": "page 1, paragraph P001-03",
+      "notes": "",
+      "uncertainty": ""
+    },
+    {
+      "pid": "P001-04",
+      "page": 1,
+      "section": "Methods",
+      "type": "heading",
+      "source": "Methods",
+      "translation": "方法",
+      "evidence": "page 1, paragraph P001-04",
+      "notes": "结构标题",
+      "uncertainty": ""
+    },
+    {
+      "pid": "P001-05",
+      "page": 1,
+      "section": "Methods",
+      "type": "paragraph",
+      "source": "Participants were excluded if they had renal impairment. Compound X was administered orally once daily. No serious adverse events were reported.",
+      "translation": "伴有肾功能损害者被排除。化合物 X 每日口服一次。未报告严重不良事件。",
+      "evidence": "page 1, paragraph P001-05",
+      "notes": "",
+      "uncertainty": ""
+    }
+  ],
+  "evidence": [
+    {
+      "path": "examples/sample_case/source.txt",
+      "sha256": "ceabff82e35d2f4f42306c6a31090db1c7d7790e3e8dfe4d253e99d90a8f31dd",
+      "bytes": 656,
+      "backend": "text",
+      "pages": 1
+    }
+  ]
+}

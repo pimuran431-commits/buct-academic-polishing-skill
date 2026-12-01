@@ -1,0 +1,9 @@
+A Randomized Study of Compound X in Adults
+
+Abstract
+
+We conducted a 12-week randomized controlled trial of 240 participants receiving 5 mg/day of compound X. The primary endpoint, LDL-C reduction, reached 18.4% versus 6.1% in the placebo group (p < 0.001; 95% confidence interval 8.9-15.7%). Adverse events occurred in 9.2% of the treatment arm, and none were severe. We did not observe a significant change in body weight (Eq. (1)). Previous work [12] reported similar results (Smith et al., 2020).
+
+Methods
+
+Participants were excluded if they had renal impairment. Compound X was administered orally once daily. No serious adverse events were reported.

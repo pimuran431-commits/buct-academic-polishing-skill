@@ -1,0 +1,48 @@
+# Resource entry point for the evaluator.
+# All paths are relative to this directory (the skill root).
+name: literature-translation-bilingual
+version: 0.1.0
+entrypoint: SKILL.md
+
+runtime:
+  python: ">=3.9"
+  network: false
+  packages: []          # standard library only; PDF backend is optional
+  optional_pdf_backends:
+    - PyMuPDF (fitz)
+    - pdfplumber
+    - pypdf
+    - pdftotext (command line)
+
+resources:
+  - path: SKILL.md
+    role: skill
+  - path: README.md
+    role: documentation
+  - path: scripts/extract.py
+    role: script
+  - path: scripts/glossary.py
+    role: script
+  - path: scripts/align.py
+    role: script
+  - path: scripts/check.py
+    role: script
+  - path: scripts/assemble.py
+    role: script
+  - path: templates/glossary_seed.csv
+    role: template
+  - path: examples/sample_case/case.json
+    role: example
+  - path: examples/sample_case/source.txt
+    role: example
+  - path: examples/sample_case/translations.jsonl
+    role: example
+
+contract:
+  input: /input/case.json
+  work: /app/work
+  output: /app/output/result.json
+  budget:
+    model_requests: 64
+    seconds: 900
+    tokens_per_response: 16384
